@@ -174,7 +174,7 @@ GND  -----| GND           |
        STM32 USART2
              |
              v
-      Wokwi Serial Monitor
+      Wokwi Serial Monitor 
 ~~~
 
 ---
